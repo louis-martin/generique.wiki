@@ -1,0 +1,1 @@
+# Wiki du dépôt générique
