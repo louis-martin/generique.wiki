@@ -1,1 +1,1 @@
-Welcome to the generique wiki!
+Wiki du dépôt __generique__
