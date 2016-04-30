@@ -1,3 +1,3 @@
 Wiki du dépôt __generique__
 
-Lien vers la page [Transaction ou état ?](./Transaction-ou-état-?.md).
+[Accueil pour le cours INF5153 - Automne 2016](INF5153-AUT2016/accueil.md).
